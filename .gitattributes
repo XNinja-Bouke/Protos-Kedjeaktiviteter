@@ -1,0 +1,9 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# VBA-filer: lagras som UTF-8 i Git (så å, ä, ö visas rätt på GitHub),
+# men skrivs ut som Windows-1252 med CRLF på datorn (det VBA-editorn kräver).
+*.bas text working-tree-encoding=CP1252 eol=crlf
+*.cls text working-tree-encoding=CP1252 eol=crlf
+*.frm text working-tree-encoding=CP1252 eol=crlf
+*.frx binary

@@ -1,0 +1,5 @@
+# Arbetsböcker innehåller kunddata – checka inte in dem
+*.xlsm
+*.xlsx
+*.xlsb
+~$*
